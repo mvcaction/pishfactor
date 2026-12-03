@@ -1,0 +1,65 @@
+# Pishfactor (پیش‌فاکتور) landing page
+
+Static marketing site for the **پیش‌فاکتور** Android app (Cafe Bazaar). Plain HTML, CSS, and vanilla JavaScript—no build step, no npm, no CDN.
+
+## Preview locally
+
+From this folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then open `http://localhost:8000/`. Any static file server works; do not open `index.html` as `file://` if you want video paths and relative assets to behave like production.
+
+## Replace placeholder assets
+
+1. **Screenshots** — Swap files in `assets/screens/` with real WebP captures (~720px wide, under 100KB each). Update `src` in `index.html` if filenames change (e.g. `02-invoice.webp`).
+2. **Hero / story images** — Same as above; keep `width`/`height` on `<img>` to avoid layout shift.
+3. **Video** — Add `assets/demo.mp4`, or edit `js/main.js` to inject an Aparat/YouTube iframe (comment in file).
+4. **QR code** — Replace `assets/qr-placeholder.svg` with your Cafe Bazaar download QR (PNG/SVG).
+5. **Open Graph image** — Replace `assets/og-image.svg` with a **1200×630** PNG/JPG; update `og:image` and `twitter:image` in `index.html` (many apps ignore SVG).
+6. **Fonts (optional)** — Download [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and place `Vazirmatn-Regular.woff2` and `Vazirmatn-Bold.woff2` in `assets/fonts/`. Until then, Tahoma/system fonts apply.
+
+## TODO checklist
+
+| Item | Where |
+|------|--------|
+| Cafe Bazaar app URL | `index.html` — search `TODO: Bazaar` and class `bazaar-link` |
+| Pro price text | `[data-price]` in `#pricing` (keep Bazaar-only wording unless you add a real price) |
+| Support email | `#contact` |
+| Telegram handle | `#contact` |
+| Privacy page legal review | `privacy.html` |
+| Canonical URL | `<link rel="canonical">` in `index.html` |
+| `demo.mp4` or video embed | `assets/demo.mp4` or `js/main.js` |
+| OG image PNG/JPG | `assets/` + meta tags |
+| Real QR | `assets/qr-placeholder.svg` |
+| Real screenshots | `assets/screens/` |
+
+## GitHub Pages
+
+1. Push this folder as its own repo to GitHub.
+2. **Settings → Pages → Build and deployment → Deploy from a branch** → branch `main`, folder `/ (root)`.
+3. `.nojekyll` is included so Jekyll does not skip paths.
+4. Optional custom domain: add a `CNAME` file at the repo root with your hostname and configure DNS at your registrar.
+
+## Structure
+
+```
+index.html
+privacy.html
+css/style.css
+js/main.js
+assets/
+  favicon.svg
+  og-image.svg
+  qr-placeholder.svg
+  screens/
+  fonts/   (.gitkeep until woff2 files added)
+README.md
+.nojekyll
+```
+
+## License
+
+Content and copy belong to the app owner. Vazirmatn is open-source (OFL) if you add those font files.

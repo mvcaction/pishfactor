@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="پوستر ویدیو معرفی">
+  <rect width="640" height="360" rx="16" fill="#1e293b"/>
+  <circle cx="320" cy="180" r="48" fill="rgba(15,157,138,0.9)"/>
+  <polygon points="305,155 305,205 350,180" fill="#fff"/>
+  <text x="320" y="300" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="18" fill="#94a3b8">پخش ویدیو</text>
+</svg>
