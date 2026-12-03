@@ -6,19 +6,19 @@
   <title>پیش‌فاکتور | اپ فارسی فاکتور، چک و انبار برای مغازه‌داران</title>
   <meta name="description" content="پیش‌فاکتور: اپ فارسی صدور فاکتور فروش و خرید، نسیه، چک و انبار برای مغازه‌ها. بدون ثبت‌نام، داده روی گوشی شما، ۱۵ فاکتور اول رایگان.">
   <meta name="theme-color" content="#0f9d8a">
-  <!-- TODO: Set canonical URL when domain is known -->
-  <link rel="canonical" href="https://example.com/">
+  <link rel="canonical" href="https://mvcaction.github.io/pishfactor/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
   <meta property="og:title" content="پیش‌فاکتور | اپ فارسی فاکتور، چک و انبار برای مغازه‌داران">
   <meta property="og:description" content="فاکتور، مشتری، چک و انبار روی گوشی خودت. بدون ثبت‌نام، آفلاین برای کار روزانه.">
+  <meta property="og:url" content="https://mvcaction.github.io/pishfactor/">
   <!-- TODO: Replace og:image with PNG/JPG 1200×630 — many messengers ignore SVG -->
-  <meta property="og:image" content="assets/og-image.svg">
+  <meta property="og:image" content="https://mvcaction.github.io/pishfactor/assets/og-image.svg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="پیش‌فاکتور | اپ فارسی فاکتور، چک و انبار">
   <meta name="twitter:description" content="صدور فاکتور فروش و خرید، پیگیری نسیه و چک، مدیریت موجودی — برای مغازه‌داران.">
-  <meta name="twitter:image" content="assets/og-image.svg">
+  <meta name="twitter:image" content="https://mvcaction.github.io/pishfactor/assets/og-image.svg">
   <link rel="stylesheet" href="css/style.css">
   <script type="application/ld+json">
   {
@@ -28,7 +28,8 @@
     "operatingSystem": "Android 7+",
     "applicationCategory": "BusinessApplication",
     "inLanguage": "fa",
-    "description": "اپ فارسی برای صدور فاکتور فروش و خرید، مشتری، چک، انبار و گزارش. بدون حساب کاربری؛ داده روی دستگاه کاربر."
+    "description": "اپ فارسی برای صدور فاکتور فروش و خرید، مشتری، چک، انبار و گزارش. بدون حساب کاربری؛ داده روی دستگاه کاربر.",
+    "url": "https://mvcaction.github.io/pishfactor/"
   }
   </script>
 </head>
@@ -41,8 +42,8 @@
         <a href="#pricing">قیمت</a>
         <a href="#faq">سوالات متداول</a>
       </nav>
-      <!-- TODO: Bazaar link -->
-      <a href="#" class="btn btn--primary">دریافت اپ</a>
+      <!-- TODO: Bazaar link — set href to Cafe Bazaar app URL when published -->
+      <a href="#bazaar-soon" class="btn btn--primary bazaar-link">دریافت اپ</a>
     </div>
   </header>
 
@@ -53,16 +54,16 @@
           <h1 id="hero-title">فاکتور، مشتری، چک و انبار؛ همه روی گوشی خودت</h1>
           <p class="muted">پیش‌فاکتور یک اپ فارسی برای صدور فاکتور فروش و خرید، پیگیری نسیه و چک و مدیریت موجودی است. ثبت‌نام نمی‌خواهد و برای کار روزانه به اینترنت هم نیازی ندارد.</p>
           <div id="hero-cta-anchor" class="btn-row">
-            <!-- TODO: Bazaar link -->
-            <a href="#" class="btn btn--primary btn--block btn--lg bazaar-link">دریافت از کافه‌بازار</a>
+            <!-- TODO: Bazaar link — set href to Cafe Bazaar app URL when published -->
+            <a href="#bazaar-soon" class="btn btn--primary btn--block btn--lg bazaar-link">دریافت از کافه‌بازار</a>
             <a href="#video" class="btn btn--secondary btn--block btn--lg">ببین چطور کار می‌کند</a>
           </div>
-          <p class="trust-line">۱۵ فاکتور اول رایگان، با همه‌ی امکانات • اندروید ۷ به بالا</p>
+          <p class="trust-line">۱۵ فاکتور اول رایگان، با همه‌ی امکانات</p>
         </div>
         <div class="hero__visual">
           <div class="phone-frame" aria-hidden="true">
             <div class="phone-frame__notch"></div>
-            <img src="assets/screens/01-hero.svg" alt="نمای صفحه اصلی اپ پیش‌فاکتور" width="200" height="433" decoding="async">
+            <img src="assets/screens/01-hero.png" alt="نمای صفحه اصلی اپ پیش‌فاکتور" width="200" height="444" decoding="async">
           </div>
           <div class="qr-card">
             <!-- TODO: Replace qr-placeholder with real Bazaar QR -->
@@ -75,25 +76,24 @@
 
     <section id="problem" class="section" aria-labelledby="problem-title">
       <div class="container">
-        <h2 id="problem-title">فاکتورهایت کجا پخش شده؟</h2>
-        <p>فاکتور روی کاغذ، یکی توی واتساپ، و طلب مشتری‌ها فقط توی ذهنت. آخر ماه نمی‌دانی چقدر فروخته‌ای و چقدر باید وصول کنی. چک‌ها گم می‌شوند و موجودی انبار با فروش جور درنمی‌آید. نرم‌افزار حسابداری هم برای مغازه‌ی تو زیادی سنگین است.</p>
-        <p class="bridge">پیش‌فاکتور همین‌ها را سبک و فارسی حل می‌کند.</p>
+        <h2 id="problem-title">پیش‌فاکتور چه مشکلاتی را حل می‌کند؟</h2>
+        <p>برای مغازه‌ای که هر روز فاکتور می‌زند، همه‌چیز در یک اپ جمع می‌شود: صدور فاکتور با PDF، دفترچه مشتری و کالا، پیگیری نسیه و چک و قسط، موجودی انبار، و گزارش فروش و طلب — فارسی، سبک، و بدون ثبت‌نام.</p>
         <div class="pain-grid" role="list">
           <article class="pain-card" role="listitem">
             <svg class="pain-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h14"/></svg>
-            فاکتور پراکنده
+            فاکتور فروش و خرید
           </article>
           <article class="pain-card" role="listitem">
             <svg class="pain-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            طلب فراموش‌شده
+            نسیه و مانده طلب
           </article>
           <article class="pain-card" role="listitem">
             <svg class="pain-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 10h4"/></svg>
-            چک گم‌شده
+            چک و اقساط
           </article>
           <article class="pain-card" role="listitem">
             <svg class="pain-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM16 17h4"/></svg>
-            موجودی ناهماهنگ
+            موجودی و گزارش
           </article>
         </div>
       </div>
@@ -125,7 +125,7 @@
           <div class="story-block__inner">
             <div class="story-block__content">
               <span class="story-block__label">روز اول</span>
-              <h2 id="story-1-title">اولین فاکتورت را همان روز بزن</h2>
+              <h2 id="story-1-title">همین الان شروع کن</h2>
               <p>اپ را نصب کن، اسم مغازه و لوگویت را بگذار و اولین فاکتور را بزن. کالا را از لیست انتخاب کن، پول را نقد بگیر و «صدور» را بزن. PDF فاکتور با لوگو و مهر مغازه آماده است و می‌توانی مستقیم برای مشتری بفرستی.</p>
               <ul class="chips">
                 <li>فاکتور فروش</li>
@@ -136,7 +136,7 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/02-invoice.svg" alt="نمای صدور فاکتور در اپ" width="200" height="433" loading="lazy" decoding="async">
+                <img src="assets/screens/02-invoice.png" alt="نمای صدور فاکتور در اپ" width="200" height="444" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -146,7 +146,7 @@
           <div class="story-block__inner">
             <div class="story-block__content">
               <span class="story-block__label">نسیه و چک</span>
-              <h2 id="story-2-title">نسیه و چک را دیگر گم نکن</h2>
+              <h2 id="story-2-title">راحت قسطی و چکی بفروش و مدیریت کن</h2>
               <p>مشتری قسطی می‌خرد؟ فاکتور را نسیه و با اقساط ثبت کن. هر قسط که رسید در جزئیات فاکتور بنویس و مانده‌ی طلب همیشه جلوی چشمت باشد. چک‌ها هم سررسید و وضعیت دارند: وصول یا برگشت.</p>
               <ul class="chips">
                 <li>اقساط</li>
@@ -158,11 +158,11 @@
               <div class="story-dual-phones">
                 <div class="phone-frame">
                   <div class="phone-frame__notch"></div>
-                  <img src="assets/screens/03-installments.svg" alt="نمای اقساط فاکتور" width="200" height="433" loading="lazy" decoding="async">
+                  <img src="assets/screens/03-installments.png" alt="نمای اقساط فاکتور" width="200" height="444" loading="lazy" decoding="async">
                 </div>
                 <div class="phone-frame">
                   <div class="phone-frame__notch"></div>
-                  <img src="assets/screens/04-cheques.svg" alt="نمای فهرست چک‌ها" width="200" height="433" loading="lazy" decoding="async">
+                  <img src="assets/screens/04-cheques.png" alt="نمای فهرست چک‌ها" width="200" height="444" loading="lazy" decoding="async">
                 </div>
               </div>
             </div>
@@ -184,7 +184,7 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/05-stock.svg" alt="نمای موجودی انبار" width="200" height="433" loading="lazy" decoding="async">
+                <img src="assets/screens/05-stock.png" alt="نمای موجودی انبار" width="200" height="444" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -195,7 +195,7 @@
             <div class="story-block__content">
               <span class="story-block__label">آخر ماه</span>
               <h2 id="story-4-title">آخر ماه، بدون ماشین‌حساب</h2>
-              <p>فروش، خرید و سود را روزانه، هفتگی، ماهانه یا سالانه ببین. یک پشتیبان بگیر تا اگر گوشی عوض شد، همه‌چیز بماند.</p>
+              <p>فروش، خرید و سود را روزانه، هفتگی، ماهانه یا سالانه ببین.</p>
               <ul class="chips">
                 <li>گزارش فروش و سود</li>
                 <li>نمودار</li>
@@ -206,7 +206,7 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/06-reports.svg" alt="نمای گزارش فروش و سود" width="200" height="433" loading="lazy" decoding="async">
+                <img src="assets/screens/06-reports.png" alt="نمای گزارش فروش و سود" width="200" height="444" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -285,7 +285,8 @@
             <li><strong>اشتراک</strong> PDF یا تصویر فاکتور.</li>
             <li><strong>چند ارز</strong> تومان، ریال، دلار، یورو و...</li>
             <li><strong>حالت تاریک و روشن</strong></li>
-            <li><strong>پشتیبان‌گیری ZIP</strong> و بازیابی.</li>
+            <li><strong>پشتیبان‌گیری ZIP</strong> از تنظیمات؛ فاکتور، مشتری، کالا و گزارش‌ها در یک فایل.</li>
+            <li><strong>بازیابی</strong> همان فایل روی گوشی جدید — دستی، بدون حساب و بدون پشتیبان ابری خودکار.</li>
             <li><strong>بدون اینترنت و بدون ثبت‌نام</strong></li>
           </ul>
         </details>
@@ -304,8 +305,8 @@
               <li>پیش‌نویس نامحدود</li>
               <li>مشتری، کالا، انبار، PDF و گزارش بدون محدودیت</li>
             </ul>
-            <!-- TODO: Bazaar link -->
-            <a href="#" class="btn btn--secondary btn--block bazaar-link">شروع رایگان</a>
+            <!-- TODO: Bazaar link — set href to Cafe Bazaar app URL when published -->
+            <a href="#bazaar-soon" class="btn btn--secondary btn--block bazaar-link">شروع رایگان</a>
           </article>
           <article class="price-card price-card--pro" aria-labelledby="price-pro">
             <h3 id="price-pro">پرو — اشتراک سالانه</h3>
@@ -317,11 +318,11 @@
               <li>تمدید خودکار؛ لغو از بخش اشتراک‌ها در بازار</li>
               <li>بازیابی خرید روی گوشی جدید</li>
             </ul>
-            <!-- TODO: Bazaar link -->
-            <a href="#" class="btn btn--primary btn--block bazaar-link">دریافت از کافه‌بازار</a>
+            <!-- TODO: Bazaar link — set href to Cafe Bazaar app URL when published -->
+            <a href="#bazaar-soon" class="btn btn--primary btn--block bazaar-link">دریافت از کافه‌بازار</a>
           </article>
         </div>
-        <p class="reassurance">اگر اشتراک تمام شود، فقط صدور فاکتور جدید متوقف می‌شود. دیدن، ویرایش، PDF و پشتیبان‌گیری همچنان آزاد است؛ اطلاعاتت گروگان نیست.</p>
+        <p class="reassurance">اگر اشتراک تمام شود، فقط صدور فاکتور جدید متوقف می‌شود. دیدن، ویرایش، PDF و پشتیبان‌گیری همچنان آزاد است.</p>
       </div>
     </section>
 
@@ -366,8 +367,9 @@
     <section id="download" class="section" aria-labelledby="download-title">
       <div class="container download-section">
         <h2 id="download-title">همین امروز اولین فاکتورت را بزن</h2>
-        <!-- TODO: Bazaar link -->
-        <a href="#" class="btn btn--primary btn--lg bazaar-link">دریافت از کافه‌بازار</a>
+        <p id="bazaar-soon" class="muted bazaar-soon-note">اپ به‌زودی در کافه‌بازار منتشر می‌شود؛ پس از انتشار، لینک دانلود در همین صفحه قرار می‌گیرد.</p>
+        <!-- TODO: Bazaar link — set href to Cafe Bazaar app URL when published -->
+        <a href="#bazaar-soon" class="btn btn--primary btn--lg bazaar-link">دریافت از کافه‌بازار</a>
         <p class="trust-line">۱۵ فاکتور اول رایگان.</p>
       </div>
     </section>
@@ -375,12 +377,7 @@
     <section id="contact" class="section" aria-labelledby="contact-title">
       <div class="container">
         <h2 id="contact-title">تماس با ما</h2>
-        <ul class="contact-list">
-          <!-- TODO: replace support email -->
-          <li>ایمیل: <a href="mailto:support@example.com">support@example.com</a></li>
-          <!-- TODO: replace Telegram handle -->
-          <li>تلگرام: <a href="https://t.me/example" rel="noopener noreferrer">@example</a></li>
-        </ul>
+        <p class="muted">ایمیل و تلگرام پشتیبانی پس از انتشار اپ در کافه‌بازار اینجا اعلام می‌شود.</p>
       </div>
     </section>
   </main>
@@ -399,8 +396,8 @@
   </footer>
 
   <aside id="sticky-cta" class="sticky-cta" aria-hidden="true" aria-label="دریافت اپ">
-    <!-- TODO: Bazaar link -->
-    <a href="#" class="btn btn--primary btn--block bazaar-link">دریافت از کافه‌بازار</a>
+    <!-- TODO: Bazaar link — set href to Cafe Bazaar app URL when published -->
+    <a href="#bazaar-soon" class="btn btn--primary btn--block bazaar-link">دریافت از کافه‌بازار</a>
   </aside>
 
   <script src="js/main.js" defer></script>

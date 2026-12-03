@@ -2,6 +2,8 @@
 
 Static marketing site for the **پیش‌فاکتور** Android app (Cafe Bazaar). Plain HTML, CSS, and vanilla JavaScript—no build step, no npm, no CDN.
 
+**Live site:** https://mvcaction.github.io/pishfactor/
+
 ## Preview locally
 
 From this folder:
@@ -23,25 +25,26 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 
 ## TODO checklist
 
-| Item | Where |
-|------|--------|
-| Cafe Bazaar app URL | `index.html` — search `TODO: Bazaar` and class `bazaar-link` |
-| Pro price text | `[data-price]` in `#pricing` (keep Bazaar-only wording unless you add a real price) |
-| Support email | `#contact` |
-| Telegram handle | `#contact` |
-| Privacy page legal review | `privacy.html` |
-| Canonical URL | `<link rel="canonical">` in `index.html` |
-| `demo.mp4` or video embed | `assets/demo.mp4` or `js/main.js` |
-| OG image PNG/JPG | `assets/` + meta tags |
-| Real QR | `assets/qr-placeholder.svg` |
-| Real screenshots | `assets/screens/` |
+| Item | Status | Where |
+|------|--------|--------|
+| Canonical / `og:url` / JSON-LD `url` | done | `index.html` |
+| GitHub Pages deploy | done | `mvcaction/pishfactor` |
+| Cafe Bazaar app URL | pending | `index.html` — search `TODO: Bazaar` and class `bazaar-link` |
+| Pro price text | done (Bazaar wording) | `[data-price]` in `#pricing` |
+| Support email | pending | `#contact` |
+| Telegram handle | pending | `#contact` |
+| Privacy page legal review | pending | `privacy.html` |
+| `demo.mp4` or video embed | pending | `assets/demo.mp4` or `js/main.js` |
+| OG image PNG/JPG | pending | `assets/` + meta tags |
+| Real QR | pending | `assets/qr-placeholder.svg` |
+| Real screenshots | pending | `assets/screens/` |
+| Optional Vazirmatn fonts | pending | `assets/fonts/` |
 
 ## GitHub Pages
 
-1. Push this folder as its own repo to GitHub.
-2. **Settings → Pages → Build and deployment → Deploy from a branch** → branch `main`, folder `/ (root)`.
-3. `.nojekyll` is included so Jekyll does not skip paths.
-4. Optional custom domain: add a `CNAME` file at the repo root with your hostname and configure DNS at your registrar.
+Deployed from branch `main`, folder `/ (root)`. `.nojekyll` is included so Jekyll does not skip paths.
+
+Optional custom domain: add a `CNAME` file at the repo root with your hostname and configure DNS at your registrar.
 
 ## Structure
 
