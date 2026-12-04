@@ -102,18 +102,22 @@
     <section id="video" class="section" aria-labelledby="video-title">
       <div class="container">
         <h2 id="video-title">یک دقیقه، از نصب تا اولین فاکتور</h2>
-        <div class="video-wrap">
-          <div id="video-container" class="video-container">
-            <button type="button" class="video-trigger" id="video-trigger" aria-label="پخش ویدیوی معرفی">
-              <img src="assets/screens/video-poster.svg" alt="" width="640" height="360" decoding="async">
-              <span class="video-trigger__play" aria-hidden="true">
-                <svg viewBox="0 0 64 64" fill="none"><circle cx="32" cy="32" r="32" fill="rgba(15,157,138,0.95)"/><path d="M26 20v24l20-12-20-12z" fill="#fff"/></svg>
-              </span>
-            </button>
-          </div>
+        <!-- dir=ltr: native video timeline/scrub works on RTL pages -->
+        <div class="video-wrap" dir="ltr">
+          <video
+            class="promo-video"
+            controls
+            playsinline
+            preload="metadata"
+            poster="assets/screens/video-poster-portrait.svg"
+            width="360"
+            height="640"
+          >
+            <source src="assets/promo_60s_fa.mp4" type="video/mp4">
+            مرورگر شما از ویدیو پشتیبانی نمی‌کند.
+          </video>
         </div>
         <p class="video-caption">اگر ویدیو نمی‌بینی، توضیحات متنی را پایین‌تر بخوان.</p>
-        <!-- TODO: Add assets/demo.mp4 or embed iframe — see js/main.js -->
       </div>
     </section>
 
@@ -126,10 +130,10 @@
             <div class="story-block__content">
               <span class="story-block__label">روز اول</span>
               <h2 id="story-1-title">همین الان شروع کن</h2>
-              <p>اپ را نصب کن، اسم مغازه و لوگویت را بگذار و اولین فاکتور را بزن. کالا را از لیست انتخاب کن، پول را نقد بگیر و «صدور» را بزن. PDF فاکتور با لوگو و مهر مغازه آماده است و می‌توانی مستقیم برای مشتری بفرستی.</p>
+              <p>اپ را نصب کن، اسم مغازه و لوگویت را بگذار و اولین فاکتور را بزن. کالا را از لیست انتخاب کن، پول را نقد بگیر و «صدور» را بزن. PDF و تصویر فاکتور با لوگو و مهر مغازه آماده‌اند و می‌توانی مستقیم برای مشتری بفرستی.</p>
               <ul class="chips">
                 <li>فاکتور فروش</li>
-                <li>PDF با مهر و امضا</li>
+                <li>PDF و تصویر با مهر و امضا</li>
                 <li>بدون ثبت‌نام</li>
               </ul>
             </div>

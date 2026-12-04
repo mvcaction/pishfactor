@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 640" role="img" aria-label="پوستر ویدیو معرفی">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="640" rx="16" fill="url(#bg)"/>
+  <text x="180" y="300" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="20" font-weight="bold" fill="#e2e8f0">پیش‌فاکتور</text>
+  <text x="180" y="340" text-anchor="middle" font-family="Tahoma,sans-serif" font-size="15" fill="#94a3b8">معرفی در یک دقیقه</text>
+</svg>

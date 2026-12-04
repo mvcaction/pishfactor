@@ -18,7 +18,7 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 
 1. **Screenshots** — Swap files in `assets/screens/` with real WebP captures (~720px wide, under 100KB each). Update `src` in `index.html` if filenames change (e.g. `02-invoice.webp`).
 2. **Hero / story images** — Same as above; keep `width`/`height` on `<img>` to avoid layout shift.
-3. **Video** — Add `assets/demo.mp4`, or edit `js/main.js` to inject an Aparat/YouTube iframe (comment in file).
+3. **Video** — `assets/promo_60s_fa.mp4` (۹:۱۶؛ موبایل و دسکتاپ عمودی وسط‌چین). Regenerate from repo root: `python tmp/build_promo_clip.py`, then copy into `assets/`. Or edit `js/main.js` for Aparat/YouTube iframe.
 4. **QR code** — Replace `assets/qr-placeholder.svg` with your Cafe Bazaar download QR (PNG/SVG).
 5. **Open Graph image** — Replace `assets/og-image.svg` with a **1200×630** PNG/JPG; update `og:image` and `twitter:image` in `index.html` (many apps ignore SVG).
 6. **Fonts (optional)** — Download [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and place `Vazirmatn-Regular.woff2` and `Vazirmatn-Bold.woff2` in `assets/fonts/`. Until then, Tahoma/system fonts apply.
@@ -34,7 +34,7 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 | Support email | pending | `#contact` |
 | Telegram handle | pending | `#contact` |
 | Privacy page legal review | pending | `privacy.html` |
-| `demo.mp4` or video embed | pending | `assets/demo.mp4` or `js/main.js` |
+| `promo_60s_fa.mp4` or video embed | done (copy from `screenshots/…` after rebuild) | `assets/promo_60s_fa.mp4` or `js/main.js` |
 | OG image PNG/JPG | pending | `assets/` + meta tags |
 | Real QR | pending | `assets/qr-placeholder.svg` |
 | Real screenshots | pending | `assets/screens/` |

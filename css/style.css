@@ -363,45 +363,20 @@ p {
   overflow: hidden;
   background: #0f172a;
   box-shadow: var(--shadow);
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
 }
 
-.video-trigger {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  width: 100%;
-  padding: 0;
-  border: none;
-  cursor: pointer;
-  background: transparent;
-}
-
-.video-trigger img {
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
-}
-
-.video-trigger__play {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.video-trigger__play svg {
-  width: 64px;
-  height: 64px;
-  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.4));
-}
-
-.video-container video {
+.promo-video {
   width: 100%;
   height: auto;
   display: block;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
   vertical-align: middle;
+  background: #0f172a;
+  touch-action: pan-y;
 }
 
 .video-caption {
@@ -727,12 +702,23 @@ p {
   body {
     padding-block-end: calc(var(--sticky-cta-h) + env(safe-area-inset-bottom, 0px));
   }
+
+  .video-wrap {
+    width: 100%;
+    max-width: none;
+  }
+
 }
 
 /* ==========================================================================
    Breakpoints — tablet & desktop
    ========================================================================== */
 @media (min-width: 700px) {
+  .video-wrap {
+    max-width: min(100%, 26rem);
+    margin-inline: auto;
+  }
+
   .site-nav {
     display: flex;
   }

@@ -4,20 +4,31 @@
   var y = document.getElementById('footer-year');
   if (y) y.textContent = String(new Date().getFullYear());
 
-  /* Video: see comment in index.html — iframe swap in js if using Aparat/YouTube */
-  var trig = document.getElementById('video-trigger');
-  var box = document.getElementById('video-container');
-  if (trig && box) {
-    function loadVideo() {
-      box.innerHTML =
-        '<video controls preload="none" playsinline poster="assets/screens/video-poster.svg">' +
-        '<source src="assets/demo.mp4" type="video/mp4">مرورگر شما از ویدیو پشتیبانی نمی‌کند.</video>';
-      var v = box.querySelector('video');
-      if (v) v.focus();
+  var promo = document.querySelector('.promo-video');
+  if (promo) {
+    var touchStartY = 0;
+    var touchScroll = false;
+    promo.addEventListener('touchstart', function (e) {
+      if (e.touches.length !== 1) return;
+      touchStartY = e.touches[0].clientY;
+      touchScroll = false;
+    }, { passive: true });
+    promo.addEventListener('touchmove', function (e) {
+      if (e.touches.length !== 1) return;
+      var dy = e.touches[0].clientY - touchStartY;
+      if (Math.abs(dy) > 12) touchScroll = true;
+      if (promo.paused && touchScroll) {
+        promo.style.pointerEvents = 'none';
+      }
+    }, { passive: true });
+    function restoreVideoPointer() {
+      promo.style.pointerEvents = '';
+      touchScroll = false;
     }
-    trig.addEventListener('click', loadVideo);
-    trig.addEventListener('keydown', function (e) {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); loadVideo(); }
+    promo.addEventListener('touchend', restoreVideoPointer, { passive: true });
+    promo.addEventListener('touchcancel', restoreVideoPointer, { passive: true });
+    promo.addEventListener('pause', function () {
+      promo.style.pointerEvents = '';
     });
   }
 
