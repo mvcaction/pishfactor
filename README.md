@@ -44,6 +44,8 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 
 Deployed from branch `main`, folder `/ (root)`. `.nojekyll` is included so Jekyll does not skip paths.
 
+**First-time setup (Persian):** see [docs/GITHUB-PAGES-SETUP.md](docs/GITHUB-PAGES-SETUP.md) or run `gh auth login` then `.\scripts\deploy-github-pages.ps1`.
+
 Optional custom domain: add a `CNAME` file at the repo root with your hostname and configure DNS at your registrar.
 
 ## Structure
