@@ -2,7 +2,10 @@
   'use strict';
   var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var y = document.getElementById('footer-year');
-  if (y) y.textContent = String(new Date().getFullYear());
+  if (y && window.PishfactorJalali) {
+    var jy = PishfactorJalali.todayInTehran().year;
+    y.textContent = PishfactorJalali.toPersianDigits(String(jy));
+  }
 
   var promo = document.querySelector('.promo-video');
   if (promo) {
