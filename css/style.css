@@ -321,6 +321,8 @@ p {
   border-radius: var(--radius-sm);
   box-shadow: var(--shadow-sm);
   font-size: 0.875rem;
+  text-decoration: none;
+  color: inherit;
 }
 
 /* ==========================================================================

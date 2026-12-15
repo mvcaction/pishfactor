@@ -29,7 +29,7 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 |------|--------|--------|
 | Canonical / `og:url` / JSON-LD `url` | done | `index.html` |
 | GitHub Pages deploy | done | `mvcaction/pishfactor` |
-| Cafe Bazaar app URL | pending | `index.html` — search `TODO: Bazaar` and class `bazaar-link` |
+| Cafe Bazaar app URL | done | `https://cafebazaar.ir/app/ir.pishfactor.app` — `index.html` (`.bazaar-link`, footer, JSON-LD) |
 | Pro price text | done (Bazaar wording) | `[data-price]` in `#pricing` |
 | Support email | pending | `#contact` |
 | Telegram handle | pending | `#contact` |
