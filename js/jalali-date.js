@@ -8,7 +8,11 @@
     1635, 2060, 2097, 2192, 2262, 2324, 2394, 2456, 3178,
   ];
 
-  function div(a, b) { return Math.trunc(a / b); }
+  var trunc = Math.trunc || function (x) {
+    return x < 0 ? Math.ceil(x) : Math.floor(x);
+  };
+
+  function div(a, b) { return trunc(a / b); }
   function mod(a, b) { return a - div(a, b) * b; }
 
   function jalCal(jy, withoutLeap) {
@@ -111,6 +115,33 @@
     return fromGregorian(g.gy, g.gm, g.gd);
   }
 
+  function jalaliYearInTehran(when) {
+    when = when || new Date();
+    try {
+      var fmt = new Intl.DateTimeFormat('en-u-ca-persian', {
+        timeZone: TEHRAN,
+        year: 'numeric',
+      });
+      if (fmt.formatToParts) {
+        var parts = fmt.formatToParts(when);
+        for (var i = 0; i < parts.length; i++) {
+          if (parts[i].type === 'year') {
+            return parseInt(parts[i].value, 10);
+          }
+        }
+      }
+      var match = fmt.format(when).match(/\d{4}/);
+      if (match) return parseInt(match[0], 10);
+    } catch (ignored) { /* algorithm fallback */ }
+    return todayInTehran(when).year;
+  }
+
+  function setFooterJalaliYear() {
+    var el = document.getElementById('footer-year');
+    if (!el) return;
+    el.textContent = toPersianDigits(String(jalaliYearInTehran()));
+  }
+
   function toPersianDigits(input) {
     var map = ['۰', '۱', '۲', '۳', '۴', '۵', '۶', '۷', '۸', '۹'];
     return String(input).replace(/[0-9]/g, function (c) {
@@ -121,6 +152,11 @@
   global.PishfactorJalali = {
     fromGregorian: fromGregorian,
     todayInTehran: todayInTehran,
+    jalaliYearInTehran: jalaliYearInTehran,
     toPersianDigits: toPersianDigits,
+    setFooterJalaliYear: setFooterJalaliYear,
   };
-})(typeof window !== 'undefined' ? window : globalThis);
+
+  setFooterJalaliYear();
+  global.addEventListener('load', setFooterJalaliYear);
+})(typeof window !== 'undefined' ? window : this);
