@@ -20,7 +20,7 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 2. **Hero / story images** — Same as above; keep `width`/`height` on `<img>` to avoid layout shift.
 3. **Video** — `assets/promo_60s_fa.mp4` (۹:۱۶؛ موبایل و دسکتاپ عمودی وسط‌چین). Regenerate from repo root: `python tmp/build_promo_clip.py`, then copy into `assets/`. Or edit `js/main.js` for Aparat/YouTube iframe.
 4. **QR code** — Replace `assets/qr-placeholder.svg` with your Cafe Bazaar download QR (PNG/SVG).
-5. **Open Graph image** — Replace `assets/og-image.svg` with a **1200×630** PNG/JPG; update `og:image` and `twitter:image` in `index.html` (many apps ignore SVG).
+5. **Open Graph image** — `assets/og-image.png` (۱۲۰۰×۶۳۰). Regenerate: `python scripts/build_og_image.py`.
 6. **Fonts (optional)** — Download [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and place `Vazirmatn-Regular.woff2` and `Vazirmatn-Bold.woff2` in `assets/fonts/`. Until then, Tahoma/system fonts apply.
 
 ## TODO checklist
