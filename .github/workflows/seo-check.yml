@@ -1,0 +1,21 @@
+name: seo-check
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1"
+
+jobs:
+  seo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: SEO checks
+        run: node scripts/seo-check.mjs .
+      - name: Live fetch (weekly)
+        if: github.event_name == 'schedule'
+        run: node scripts/seo-check.mjs . --live

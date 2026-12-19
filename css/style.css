@@ -312,6 +312,14 @@ p {
   color: inherit;
 }
 
+.qr-card img {
+  display: block;
+  width: 240px;
+  height: 240px;
+  background: #fff;
+  image-rendering: pixelated;
+}
+
 /* ==========================================================================
    Problem cards
    ========================================================================== */

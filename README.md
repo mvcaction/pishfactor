@@ -2,9 +2,12 @@
 
 Static marketing site for the **پیش‌فاکتور** Android app (Cafe Bazaar). Plain HTML, CSS, and vanilla JavaScript—no build step, no npm, no CDN.
 
-**Live site:** https://mvcaction.github.io/pishfactor/
+**Live site (canonical):** https://pishfakctor.ir/  
+GitHub Pages fallback: https://mvcaction.github.io/pishfactor/
 
-**کندی از ایران بدون VPN:** [docs/IRAN-HOSTING.md](docs/IRAN-HOSTING.md) — معمولاً مسیر تا GitHub است؛ برای کاربر نهایی CDN/دامنهٔ داخل کشور پیشنهاد می‌شود.
+SEO check: `node scripts/seo-check.mjs .`
+
+Internal notes (not published with the site) live in the parent repo: `../docs-internal/` (`IRAN-HOSTING.md`, `SEO-PLAN.md`, `PUBLISH-CHECKLIST.md`, `bazaar-listing-draft.md`, `GITHUB-PAGES-SETUP.md`).
 
 ## Preview locally
 
@@ -46,7 +49,7 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 
 Deployed from branch `main`, folder `/ (root)`. `.nojekyll` is included so Jekyll does not skip paths.
 
-**First-time setup (Persian):** see [docs/GITHUB-PAGES-SETUP.md](docs/GITHUB-PAGES-SETUP.md) or run `gh auth login` then `.\scripts\deploy-github-pages.ps1`.
+**First-time setup (Persian):** see parent `../docs-internal/GITHUB-PAGES-SETUP.md` or run `gh auth login` then `.\scripts\deploy-github-pages.ps1`.
 
 Optional custom domain: add a `CNAME` file at the repo root with your hostname and configure DNS at your registrar.
 
