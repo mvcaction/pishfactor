@@ -4,6 +4,8 @@ Static marketing site for the **پیش‌فاکتور** Android app (Cafe Bazaar
 
 **Live site:** https://mvcaction.github.io/pishfactor/
 
+**کندی از ایران بدون VPN:** [docs/IRAN-HOSTING.md](docs/IRAN-HOSTING.md) — معمولاً مسیر تا GitHub است؛ برای کاربر نهایی CDN/دامنهٔ داخل کشور پیشنهاد می‌شود.
+
 ## Preview locally
 
 From this folder:

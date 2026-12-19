@@ -13,18 +13,8 @@
       source.removeAttribute('data-src');
       promo.load();
     }
-    promo.addEventListener('play', loadPromoMedia);
-    promo.addEventListener('click', loadPromoMedia);
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(
-        function (entries) {
-          if (entries.some(function (e) { return e.isIntersecting; })) {
-            loadPromoMedia();
-          }
-        },
-        { rootMargin: '240px' }
-      ).observe(promo);
-    }
+    promo.addEventListener('play', loadPromoMedia, { once: true });
+    promo.addEventListener('click', loadPromoMedia, { once: true });
     var touchStartY = 0;
     var touchScroll = false;
     promo.addEventListener('touchstart', function (e) {
@@ -115,5 +105,26 @@
     }
     if (hero) new IntersectionObserver(function (e) { heroOn = e[0].isIntersecting; syncBar(); }, { threshold: 0.15 }).observe(hero);
     if (dl) new IntersectionObserver(function (e) { dlOn = e[0].isIntersecting; syncBar(); }, { threshold: 0.2 }).observe(dl);
+  }
+
+  var footerYear = document.getElementById('footer-year');
+  if (footerYear) {
+    try {
+      var parts = new Intl.DateTimeFormat('en-u-ca-persian', {
+        timeZone: 'Asia/Tehran',
+        year: 'numeric',
+      }).formatToParts(new Date());
+      var jy = '';
+      for (var i = 0; i < parts.length; i++) {
+        if (parts[i].type === 'year') jy = parts[i].value;
+      }
+      if (jy) {
+        footerYear.textContent = jy.replace(/[0-9]/g, function (c) {
+          return '۰۱۲۳۴۵۶۷۸۹'[c.charCodeAt(0) - 48];
+        });
+      }
+    } catch (err) {
+      footerYear.textContent = '';
+    }
   }
 })();
