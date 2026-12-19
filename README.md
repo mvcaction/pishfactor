@@ -16,9 +16,9 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 
 ## Replace placeholder assets
 
-1. **Screenshots** — Swap files in `assets/screens/` with real WebP captures (~720px wide, under 100KB each). Update `src` in `index.html` if filenames change (e.g. `02-invoice.webp`).
+1. **Screenshots** — Drop PNG captures in `assets/screens/`, then run `python scripts/optimize_landing_assets.py` to generate `*.webp` (۴۴۰px wide for retina). `index.html` uses `<picture>` with WebP + PNG fallback.
 2. **Hero / story images** — Same as above; keep `width`/`height` on `<img>` to avoid layout shift.
-3. **Video** — `assets/promo_60s_fa.mp4` (۹:۱۶؛ موبایل و دسکتاپ عمودی وسط‌چین). Regenerate from repo root: `python tmp/build_promo_clip.py`, then copy into `assets/`. Or edit `js/main.js` for Aparat/YouTube iframe.
+3. **Video** — `assets/promo_60s_fa.mp4` (۹:۱۶، ~۷۲۰p برای وب). After replacing the master file, run `python scripts/optimize_landing_assets.py` to re-encode (faststart, smaller bitrate). Playback loads lazily until the section is near the viewport or the user hits play.
 4. **QR code** — Replace `assets/qr-placeholder.svg` with your Cafe Bazaar download QR (PNG/SVG).
 5. **Open Graph image** — `assets/og-image.png` (۱۲۰۰×۶۳۰). Regenerate: `python scripts/build_og_image.py`.
 6. **Fonts (optional)** — Download [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and place `Vazirmatn-Regular.woff2` and `Vazirmatn-Bold.woff2` in `assets/fonts/`. Until then, Tahoma/system fonts apply.

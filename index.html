@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#0f9d8a">
   <link rel="canonical" href="https://mvcaction.github.io/pishfactor/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="assets/screens/01-hero.webp" type="image/webp" fetchpriority="high">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
   <meta property="og:title" content="پیش‌فاکتور | اپ فارسی فاکتور، چک و انبار برای مغازه‌داران">
@@ -22,7 +23,7 @@
   <meta name="twitter:title" content="پیش‌فاکتور | اپ فارسی فاکتور، چک و انبار">
   <meta name="twitter:description" content="صدور فاکتور فروش و خرید، پیگیری نسیه و چک، مدیریت موجودی — برای مغازه‌داران.">
   <meta name="twitter:image" content="https://mvcaction.github.io/pishfactor/assets/og-image.png">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -65,7 +66,10 @@
         <div class="hero__visual">
           <div class="phone-frame" aria-hidden="true">
             <div class="phone-frame__notch"></div>
-            <img src="assets/screens/01-hero.png" alt="نمای صفحه اصلی اپ پیش‌فاکتور" width="200" height="444" decoding="async">
+            <picture>
+              <source srcset="assets/screens/01-hero.webp" type="image/webp">
+              <img src="assets/screens/01-hero.png" alt="نمای صفحه اصلی اپ پیش‌فاکتور" width="200" height="444" decoding="async" fetchpriority="high">
+            </picture>
           </div>
           <a href="https://cafebazaar.ir/app/ir.pishfactor.app" target="_blank" rel="noopener noreferrer" class="qr-card">
             <!-- TODO: Replace qr-placeholder with real Bazaar QR -->
@@ -110,12 +114,12 @@
             class="promo-video"
             controls
             playsinline
-            preload="metadata"
+            preload="none"
             poster="assets/screens/video-poster-portrait.svg"
             width="360"
             height="640"
           >
-            <source src="assets/promo_60s_fa.mp4" type="video/mp4">
+            <source data-src="assets/promo_60s_fa.mp4" type="video/mp4">
             مرورگر شما از ویدیو پشتیبانی نمی‌کند.
           </video>
         </div>
@@ -142,7 +146,10 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/02-invoice.png" alt="نمای صدور فاکتور در اپ" width="200" height="444" loading="lazy" decoding="async">
+                <picture>
+                  <source srcset="assets/screens/02-invoice.webp" type="image/webp">
+                  <img src="assets/screens/02-invoice.png" alt="نمای صدور فاکتور در اپ" width="200" height="444" loading="lazy" decoding="async">
+                </picture>
               </div>
             </div>
           </div>
@@ -164,11 +171,17 @@
               <div class="story-dual-phones">
                 <div class="phone-frame">
                   <div class="phone-frame__notch"></div>
-                  <img src="assets/screens/03-installments.png" alt="نمای اقساط فاکتور" width="200" height="444" loading="lazy" decoding="async">
+                  <picture>
+                    <source srcset="assets/screens/03-installments.webp" type="image/webp">
+                    <img src="assets/screens/03-installments.png" alt="نمای اقساط فاکتور" width="200" height="444" loading="lazy" decoding="async">
+                  </picture>
                 </div>
                 <div class="phone-frame">
                   <div class="phone-frame__notch"></div>
-                  <img src="assets/screens/04-cheques.png" alt="نمای فهرست چک‌ها" width="200" height="444" loading="lazy" decoding="async">
+                  <picture>
+                    <source srcset="assets/screens/04-cheques.webp" type="image/webp">
+                    <img src="assets/screens/04-cheques.png" alt="نمای فهرست چک‌ها" width="200" height="444" loading="lazy" decoding="async">
+                  </picture>
                 </div>
               </div>
             </div>
@@ -190,7 +203,10 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/05-stock.png" alt="نمای موجودی انبار" width="200" height="444" loading="lazy" decoding="async">
+                <picture>
+                  <source srcset="assets/screens/05-stock.webp" type="image/webp">
+                  <img src="assets/screens/05-stock.png" alt="نمای موجودی انبار" width="200" height="444" loading="lazy" decoding="async">
+                </picture>
               </div>
             </div>
           </div>
@@ -212,7 +228,10 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/06-reports.png" alt="نمای گزارش فروش و سود" width="200" height="444" loading="lazy" decoding="async">
+                <picture>
+                  <source srcset="assets/screens/06-reports.webp" type="image/webp">
+                  <img src="assets/screens/06-reports.png" alt="نمای گزارش فروش و سود" width="200" height="444" loading="lazy" decoding="async">
+                </picture>
               </div>
             </div>
           </div>
@@ -403,7 +422,7 @@
     <a href="https://cafebazaar.ir/app/ir.pishfactor.app" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--block bazaar-link">دریافت از کافه‌بازار</a>
   </aside>
 
-  <script src="js/jalali-date.js?v=2" defer></script>
-  <script src="js/main.js?v=2" defer></script>
+  <script src="js/jalali-date.js?v=3" defer></script>
+  <script src="js/main.js?v=3" defer></script>
 </body>
 </html>

@@ -36,21 +36,7 @@
   }
 }
 
-@font-face {
-  font-family: Vazirmatn;
-  src: url("../assets/fonts/Vazirmatn-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: Vazirmatn;
-  src: url("../assets/fonts/Vazirmatn-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
+/* Optional: add Vazirmatn woff2 under assets/fonts/ and restore @font-face (see README). */
 
 /* ==========================================================================
    Base
@@ -74,7 +60,7 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  font-family: "Vazirmatn", Tahoma, "Segoe UI", system-ui, sans-serif;
+  font-family: Tahoma, "Segoe UI", system-ui, sans-serif;
   font-size: 16px;
   line-height: 1.9;
   color: var(--text);
@@ -305,7 +291,9 @@ p {
   background: #1a2332;
 }
 
+.phone-frame picture,
 .phone-frame img {
+  display: block;
   width: 100%;
   height: auto;
   border-radius: 20px;
