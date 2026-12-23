@@ -14,7 +14,7 @@
       promo.load();
     }
     promo.addEventListener('play', loadPromoMedia, { once: true });
-    promo.addEventListener('click', loadPromoMedia, { once: true });
+    promo.addEventListener('pointerdown', loadPromoMedia, { once: true });
     var touchStartY = 0;
     var touchScroll = false;
     promo.addEventListener('touchstart', function (e) {
@@ -98,10 +98,19 @@
   var dl = document.getElementById('download');
   if (bar && 'IntersectionObserver' in window) {
     var heroOn = true, dlOn = false;
+    var barLink = bar.querySelector('a');
     function syncBar() {
       var on = !heroOn && !dlOn;
       bar.classList.toggle('is-active', on);
       bar.setAttribute('aria-hidden', on ? 'false' : 'true');
+      if (barLink) {
+        if (on) barLink.removeAttribute('tabindex');
+        else barLink.setAttribute('tabindex', '-1');
+      }
+      try {
+        if (on) bar.removeAttribute('inert');
+        else bar.setAttribute('inert', '');
+      } catch (e) { /* inert unsupported */ }
     }
     if (hero) new IntersectionObserver(function (e) { heroOn = e[0].isIntersecting; syncBar(); }, { threshold: 0.15 }).observe(hero);
     if (dl) new IntersectionObserver(function (e) { dlOn = e[0].isIntersecting; syncBar(); }, { threshold: 0.2 }).observe(dl);
@@ -124,7 +133,12 @@
         });
       }
     } catch (err) {
-      footerYear.textContent = '';
+      /* ignore */
+    }
+    if (!footerYear.textContent) {
+      footerYear.textContent = String(new Date().getFullYear()).replace(/[0-9]/g, function (c) {
+        return '۰۱۲۳۴۵۶۷۸۹'[c.charCodeAt(0) - 48];
+      });
     }
   }
 })();

@@ -23,25 +23,77 @@
   <meta name="twitter:title" content="پیش‌فاکتور | اپ فاکتور و حسابداری — بدون ثبت‌نام، ۱۵ فاکتور رایگان">
   <meta name="twitter:description" content="پیش‌فاکتور، اپ فاکتور و حسابداری مغازه روی گوشی: فاکتور فروش و خرید، نسیه و اقساط، چک و انبار. بدون ثبت‌نام؛ ۱۵ فاکتور اول رایگان و دریافت از کافه‌بازار.">
   <meta name="twitter:image" content="https://pishfakctor.ir/assets/og-image.png">
-  <link rel="stylesheet" href="css/style.css?v=5">
+  <link rel="stylesheet" href="css/style.css?v=6">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "پیش‌فاکتور",
-    "operatingSystem": "Android 7+",
-    "applicationCategory": "BusinessApplication",
-    "inLanguage": "fa",
-    "description": "اپ فارسی فاکتور و حسابداری مغازه برای صدور فاکتور فروش و خرید، مشتری، چک، انبار و گزارش. بدون حساب کاربری؛ داده روی دستگاه کاربر.",
-    "url": "https://pishfakctor.ir/",
-    "downloadUrl": "https://cafebazaar.ir/app/ir.pishfactor.app",
-    "screenshot": [
-      "https://pishfakctor.ir/assets/screens/01-hero.webp",
-      "https://pishfakctor.ir/assets/screens/02-invoice.webp",
-      "https://pishfakctor.ir/assets/screens/03-installments.webp",
-      "https://pishfakctor.ir/assets/screens/04-cheques.webp",
-      "https://pishfakctor.ir/assets/screens/05-stock.webp",
-      "https://pishfakctor.ir/assets/screens/06-reports.webp"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://pishfakctor.ir/#website",
+        "url": "https://pishfakctor.ir/",
+        "name": "پیش‌فاکتور",
+        "inLanguage": "fa-IR",
+        "publisher": { "@id": "https://pishfakctor.ir/#organization" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://pishfakctor.ir/#organization",
+        "name": "گروه توسعه پارس",
+        "url": "https://pishfakctor.ir/",
+        "sameAs": [
+          "https://cafebazaar.ir/app/ir.pishfactor.app",
+          "https://t.me/pishfactorsupport",
+          "https://ble.ir/pishfactorsupport"
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://pishfakctor.ir/#app",
+        "name": "پیش‌فاکتور",
+        "operatingSystem": "Android 7+",
+        "applicationCategory": "FinanceApplication",
+        "applicationSubCategory": "BusinessApplication",
+        "inLanguage": "fa",
+        "softwareVersion": "0.1.4",
+        "description": "برنامه فاکتور فروش و خرید و حسابداری مغازه؛ فاکتور ساز اندروید بدون ثبت‌نام؛ کار آفلاین؛ داده روی دستگاه.",
+        "url": "https://pishfakctor.ir/",
+        "downloadUrl": "https://cafebazaar.ir/app/ir.pishfactor.app",
+        "publisher": { "@id": "https://pishfakctor.ir/#organization" },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "رایگان — ۱۵ فاکتور صادرشده",
+            "price": "0",
+            "priceCurrency": "IRR",
+            "url": "https://cafebazaar.ir/app/ir.pishfactor.app"
+          },
+          {
+            "@type": "Offer",
+            "name": "پرو — اشتراک سالانه",
+            "url": "https://cafebazaar.ir/app/ir.pishfactor.app",
+            "availability": "https://schema.org/InStock",
+            "description": "صدور فاکتور نامحدود؛ قیمت هنگام خرید در کافه‌بازار نمایش داده می‌شود."
+          }
+        ],
+        "screenshot": [
+          "https://pishfakctor.ir/assets/screens/01-hero.webp",
+          "https://pishfakctor.ir/assets/screens/02-invoice.webp",
+          "https://pishfakctor.ir/assets/screens/03-installments.webp",
+          "https://pishfakctor.ir/assets/screens/04-cheques.webp",
+          "https://pishfakctor.ir/assets/screens/05-stock.webp",
+          "https://pishfakctor.ir/assets/screens/06-reports.webp"
+        ]
+      },
+      {
+        "@type": "VideoObject",
+        "name": "پیش‌فاکتور — از نصب تا اولین فاکتور",
+        "description": "معرفی کوتاه اپ فاکتور پیش‌فاکتور برای مغازه.",
+        "thumbnailUrl": "https://pishfakctor.ir/assets/screens/video-poster-portrait.svg",
+        "contentUrl": "https://pishfakctor.ir/assets/promo_60s_fa.mp4",
+        "uploadDate": "2025-12-01",
+        "inLanguage": "fa"
+      }
     ]
   }
   </script>
@@ -53,7 +105,7 @@
       {
         "@type": "Question",
         "name": "باید ثبت‌نام کنم؟",
-        "acceptedAnswer": { "@type": "Answer", "text": "خیر. حساب کاربری ندارد و همه‌چیز روی گوشی خودت می‌ماند." }
+        "acceptedAnswer": { "@type": "Answer", "text": "خیر. حساب کاربری ندارد و همه چیز روی گوشی خودت می‌ماند." }
       },
       {
         "@type": "Question",
@@ -126,7 +178,7 @@
       <nav class="site-nav" aria-label="ناوبری اصلی">
         <a href="#features">امکانات</a>
         <a href="#pricing">قیمت</a>
-        <a href="#faq">سوالات متداول</a>
+        <a href="#faq">سؤالات متداول</a>
       </nav>
       <a href="https://cafebazaar.ir/app/ir.pishfactor.app?utm_source=website&amp;utm_medium=organic&amp;utm_campaign=home&amp;utm_content=header" target="_blank" rel="noopener noreferrer" class="btn btn--primary bazaar-link">دریافت اپ</a>
     </div>
@@ -136,8 +188,8 @@
     <section id="hero" class="hero section" aria-labelledby="hero-title">
       <div class="container hero__grid">
         <div class="hero__content">
-          <h1 id="hero-title">اپ فاکتور و حسابداری مغازه؛ همه‌چیز روی گوشی خودت</h1>
-          <p class="muted">پیش‌فاکتور یک اپ فارسی فاکتور و حسابداری مغازه است: صدور فاکتور فروش و خرید، پیگیری نسیه و اقساط و چک، و مدیریت موجودی انبار. ثبت‌نام نمی‌خواهد و برای کار روزانه به اینترنت هم نیازی ندارد.</p>
+          <h1 id="hero-title">برنامه فاکتور فروش و حسابداری مغازه (فاکتور ساز اندروید)، بدون ثبت‌نام</h1>
+          <p class="muted">پیش‌فاکتور یک اپلیکیشن فارسی فاکتور و حسابداری مغازه است: صدور فاکتور فروش و خرید، پیگیری نسیه و اقساط و چک، و مدیریت موجودی انبار. ثبت‌نام نمی‌خواهد و برای کار روزانه آفلاین هم کافی است.</p>
           <div id="hero-cta-anchor" class="btn-row">
             <a href="https://cafebazaar.ir/app/ir.pishfactor.app?utm_source=website&amp;utm_medium=organic&amp;utm_campaign=home&amp;utm_content=hero" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--block btn--lg bazaar-link">دریافت از کافه‌بازار</a>
             <a href="#video" class="btn btn--secondary btn--block btn--lg">ببین چطور کار می‌کند</a>
@@ -396,8 +448,7 @@
           </article>
           <article class="price-card price-card--pro" aria-labelledby="price-pro">
             <h3 id="price-pro">پرو — اشتراک سالانه</h3>
-            <!-- TODO: replace with final price -->
-            <span class="price-spot" data-price>قیمت در کافه‌بازار نمایش داده می‌شود</span>
+            <span class="price-spot" data-price>مبلغ اشتراک سالانه هنگام خرید در کافه‌بازار نمایش داده می‌شود</span>
             <ul>
               <li>صدور فاکتور نامحدود (۳۶۵ روز)</li>
               <li>پرداخت از طریق کافه‌بازار</li>
@@ -413,10 +464,10 @@
 
     <section id="faq" class="section" aria-labelledby="faq-title">
       <div class="container">
-        <h2 id="faq-title">سوالات متداول</h2>
+        <h2 id="faq-title">سؤالات متداول</h2>
         <details class="faq-item">
           <summary>باید ثبت‌نام کنم؟</summary>
-          <div class="faq-item__body">خیر. حساب کاربری ندارد و همه‌چیز روی گوشی خودت می‌ماند.</div>
+          <div class="faq-item__body">خیر. حساب کاربری ندارد و همه چیز روی گوشی خودت می‌ماند.</div>
         </details>
         <details class="faq-item">
           <summary>بدون اینترنت کار می‌کند؟</summary>
@@ -481,6 +532,7 @@
     <section id="contact" class="section" aria-labelledby="contact-title">
       <div class="container">
         <h2 id="contact-title">تماس با ما</h2>
+        <p class="muted">توسعه‌دهنده: گروه توسعه پارس — <a href="about.html">درباره ما</a></p>
         <ul class="contact-list">
           <li>پشتیبانی تلگرام: <a href="https://t.me/pishfactorsupport" target="_blank" rel="noopener noreferrer">@pishfactorsupport</a></li>
           <li>پشتیبانی بله: <a href="https://ble.ir/pishfactorsupport" target="_blank" rel="noopener noreferrer">pishfactorsupport</a></li>
@@ -494,7 +546,9 @@
       <p><strong>پیش‌فاکتور</strong></p>
       <p class="muted">ساخته‌شده برای کسب‌وکارهای ایرانی</p>
       <nav class="footer-links" aria-label="پاورقی">
+        <a href="about.html">درباره ما</a>
         <a href="privacy.html">حریم خصوصی</a>
+        <a href="terms.html">شرایط استفاده</a>
         <a href="#contact">تماس</a>
         <a href="#download">دانلود</a>
         <a href="https://cafebazaar.ir/app/ir.pishfactor.app?utm_source=website&amp;utm_medium=organic&amp;utm_campaign=home&amp;utm_content=footer" target="_blank" rel="noopener noreferrer">کافه‌بازار</a>
@@ -507,6 +561,6 @@
     <a href="https://cafebazaar.ir/app/ir.pishfactor.app?utm_source=website&amp;utm_medium=organic&amp;utm_campaign=home&amp;utm_content=sticky_cta" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--block bazaar-link">دریافت از کافه‌بازار</a>
   </aside>
 
-  <script src="js/main.js?v=4" defer></script>
+  <script src="js/main.js?v=5" defer></script>
 </body>
 </html>
