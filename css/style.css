@@ -376,6 +376,13 @@ p {
   touch-action: pan-y;
 }
 
+.video-description {
+  color: var(--muted);
+  font-size: 1rem;
+  margin-block-end: 1rem;
+  max-width: 42rem;
+}
+
 .video-caption {
   font-size: 0.9375rem;
   color: var(--muted);

@@ -13,6 +13,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 SCREENS = ROOT / "assets" / "screens"
 PROMO = ROOT / "assets" / "promo_60s_fa.mp4"
+PROMO_POSTER = SCREENS / "promo-video-poster.jpg"
 SCREEN_MAX_W = 440
 WEBP_QUALITY = 82
 
@@ -38,6 +39,33 @@ def ffmpeg_exe() -> str | None:
         return imageio_ffmpeg.get_ffmpeg_exe()
     except Exception:
         return shutil.which("ffmpeg")
+
+
+def extract_promo_poster(ff: str, *, at_sec: float = 2.0) -> None:
+    if not PROMO.is_file():
+        print("skip poster: missing", PROMO, file=sys.stderr)
+        return
+    SCREENS.mkdir(parents=True, exist_ok=True)
+    cmd = [
+        ff,
+        "-y",
+        "-ss",
+        str(at_sec),
+        "-i",
+        str(PROMO),
+        "-vf",
+        "scale=720:1280:force_original_aspect_ratio=decrease",
+        "-vframes",
+        "1",
+        "-q:v",
+        "2",
+        "-update",
+        "1",
+        str(PROMO_POSTER),
+    ]
+    subprocess.run(cmd, check=True)
+    kb = PROMO_POSTER.stat().st_size / 1024
+    print(f"poster: {PROMO_POSTER.name} {kb:.0f} KB")
 
 
 def compress_promo(ff: str, *, height: int = 1280, crf: int = 28) -> None:
@@ -95,6 +123,7 @@ def main() -> None:
         if not ff:
             print("skip promo: ffmpeg not found", file=sys.stderr)
         else:
+            extract_promo_poster(ff)
             compress_promo(ff)
 
 

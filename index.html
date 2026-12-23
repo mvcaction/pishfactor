@@ -87,12 +87,18 @@
       },
       {
         "@type": "VideoObject",
-        "name": "پیش‌فاکتور — از نصب تا اولین فاکتور",
-        "description": "معرفی کوتاه اپ فاکتور پیش‌فاکتور برای مغازه.",
-        "thumbnailUrl": "https://pishfakctor.ir/assets/screens/video-poster-portrait.svg",
+        "@id": "https://pishfakctor.ir/#promo-video",
+        "name": "یک دقیقه، از نصب تا اولین فاکتور",
+        "description": "در این ویدیو نصب پیش‌فاکتور از کافه‌بازار و صدور اولین فاکتور فروش روی گوشی نشان داده می‌شود.",
+        "thumbnailUrl": "https://pishfakctor.ir/assets/screens/promo-video-poster.jpg",
         "contentUrl": "https://pishfakctor.ir/assets/promo_60s_fa.mp4",
-        "uploadDate": "2025-12-01",
-        "inLanguage": "fa"
+        "embedUrl": "https://pishfakctor.ir/#video",
+        "duration": "PT30S",
+        "inLanguage": "fa",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": "https://pishfakctor.ir/"
+        }
       }
     ]
   }
@@ -237,18 +243,20 @@
     <section id="video" class="section" aria-labelledby="video-title">
       <div class="container">
         <h2 id="video-title">یک دقیقه، از نصب تا اولین فاکتور</h2>
+        <p class="video-description" id="video-description">در این ویدیو نصب پیش‌فاکتور از کافه‌بازار و صدور اولین فاکتور فروش روی گوشی نشان داده می‌شود.</p>
         <!-- dir=ltr: native video timeline/scrub works on RTL pages -->
         <div class="video-wrap" dir="ltr">
           <video
             class="promo-video"
             controls
             playsinline
-            preload="none"
-            poster="assets/screens/video-poster-portrait.svg"
+            preload="metadata"
+            poster="assets/screens/promo-video-poster.jpg"
             width="360"
             height="640"
+            aria-labelledby="video-title video-description"
           >
-            <source data-src="assets/promo_60s_fa.mp4" type="video/mp4">
+            <source src="assets/promo_60s_fa.mp4" type="video/mp4">
             مرورگر شما از ویدیو پشتیبانی نمی‌کند.
           </video>
         </div>
