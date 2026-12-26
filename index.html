@@ -7,8 +7,7 @@
   <meta name="description" content="پیش‌فاکتور، اپ فاکتور و حسابداری مغازه روی گوشی: فاکتور فروش و خرید، نسیه و اقساط، چک و انبار. بدون ثبت‌نام؛ ۱۵ فاکتور اول رایگان و دریافت از کافه‌بازار.">
   <meta name="theme-color" content="#0f9d8a">
   <link rel="canonical" href="https://pishfakctor.ir/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" as="image" href="assets/screens/01-hero.webp" type="image/webp" fetchpriority="high">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fa_IR">
   <meta property="og:title" content="پیش‌فاکتور | اپ فاکتور و حسابداری — بدون ثبت‌نام، ۱۵ فاکتور رایگان">
@@ -23,7 +22,8 @@
   <meta name="twitter:title" content="پیش‌فاکتور | اپ فاکتور و حسابداری — بدون ثبت‌نام، ۱۵ فاکتور رایگان">
   <meta name="twitter:description" content="پیش‌فاکتور، اپ فاکتور و حسابداری مغازه روی گوشی: فاکتور فروش و خرید، نسیه و اقساط، چک و انبار. بدون ثبت‌نام؛ ۱۵ فاکتور اول رایگان و دریافت از کافه‌بازار.">
   <meta name="twitter:image" content="https://pishfakctor.ir/assets/og-image.png">
-  <link rel="stylesheet" href="css/style.css?v=6">
+  <link rel="stylesheet" href="/css/style.css?v=7">
+  <link rel="preload" as="image" href="/assets/screens/01-hero.webp" type="image/webp" fetchpriority="high">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -90,7 +90,7 @@
         "@id": "https://pishfakctor.ir/#promo-video",
         "name": "یک دقیقه، از نصب تا اولین فاکتور",
         "description": "در این ویدیو نصب پیش‌فاکتور از کافه‌بازار و صدور اولین فاکتور فروش روی گوشی نشان داده می‌شود.",
-        "thumbnailUrl": "https://pishfakctor.ir/assets/screens/promo-video-poster.jpg",
+        "thumbnailUrl": "https://pishfakctor.ir/assets/screens/promo-video-poster.webp",
         "contentUrl": "https://pishfakctor.ir/assets/promo_60s_fa.mp4",
         "embedUrl": "https://pishfakctor.ir/#video",
         "duration": "PT30S",
@@ -205,10 +205,10 @@
         <div class="hero__visual">
           <div class="phone-frame" aria-hidden="true">
             <div class="phone-frame__notch"></div>
-            <img src="assets/screens/01-hero.webp" alt="نمای صفحه اصلی اپ پیش‌فاکتور" width="200" height="444" decoding="async" fetchpriority="high">
+            <img src="/assets/screens/01-hero.webp" alt="نمای صفحه اصلی اپ پیش‌فاکتور" width="200" height="444" decoding="async" fetchpriority="high">
           </div>
           <a href="https://cafebazaar.ir/app/ir.pishfactor.app?utm_source=website&amp;utm_medium=organic&amp;utm_campaign=home&amp;utm_content=qr" target="_blank" rel="noopener noreferrer" class="qr-card">
-            <img src="images/bazaar-qr.svg" alt="کد QR دریافت پیش‌فاکتور از کافه‌بازار" width="240" height="240" decoding="async">
+            <img src="/images/bazaar-qr.svg" alt="کد QR دریافت پیش‌فاکتور از کافه‌بازار" width="240" height="240" decoding="async">
             <span>با گوشی اسکن کن</span>
           </a>
         </div>
@@ -250,13 +250,13 @@
             class="promo-video"
             controls
             playsinline
-            preload="metadata"
-            poster="assets/screens/promo-video-poster.jpg"
+            preload="none"
+            poster="/assets/screens/promo-video-poster.webp"
             width="360"
             height="640"
             aria-labelledby="video-title video-description"
           >
-            <source src="assets/promo_60s_fa.mp4" type="video/mp4">
+            <source data-src="/assets/promo_60s_fa.mp4" type="video/mp4">
             مرورگر شما از ویدیو پشتیبانی نمی‌کند.
           </video>
         </div>
@@ -283,7 +283,7 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/02-invoice.webp" alt="نمای صدور فاکتور در اپ" width="200" height="444" loading="lazy" decoding="async">
+                <img src="/assets/screens/02-invoice.webp" alt="نمای صدور فاکتور در اپ" width="200" height="444" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -305,11 +305,11 @@
               <div class="story-dual-phones">
                 <div class="phone-frame">
                   <div class="phone-frame__notch"></div>
-                  <img src="assets/screens/03-installments.webp" alt="نمای اقساط فاکتور" width="200" height="444" loading="lazy" decoding="async">
+                  <img src="/assets/screens/03-installments.webp" alt="نمای اقساط فاکتور" width="200" height="444" loading="lazy" decoding="async">
                 </div>
                 <div class="phone-frame">
                   <div class="phone-frame__notch"></div>
-                  <img src="assets/screens/04-cheques.webp" alt="نمای فهرست چک‌ها" width="200" height="444" loading="lazy" decoding="async">
+                  <img src="/assets/screens/04-cheques.webp" alt="نمای فهرست چک‌ها" width="200" height="444" loading="lazy" decoding="async">
                 </div>
               </div>
             </div>
@@ -331,7 +331,7 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/05-stock.webp" alt="نمای موجودی انبار" width="200" height="444" loading="lazy" decoding="async">
+                <img src="/assets/screens/05-stock.webp" alt="نمای موجودی انبار" width="200" height="444" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -353,7 +353,7 @@
             <div class="story-block__media">
               <div class="phone-frame">
                 <div class="phone-frame__notch"></div>
-                <img src="assets/screens/06-reports.webp" alt="نمای گزارش فروش و سود" width="200" height="444" loading="lazy" decoding="async">
+                <img src="/assets/screens/06-reports.webp" alt="نمای گزارش فروش و سود" width="200" height="444" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -569,6 +569,6 @@
     <a href="https://cafebazaar.ir/app/ir.pishfactor.app?utm_source=website&amp;utm_medium=organic&amp;utm_campaign=home&amp;utm_content=sticky_cta" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--block bazaar-link">دریافت از کافه‌بازار</a>
   </aside>
 
-  <script src="js/main.js?v=5" defer></script>
+  <script src="/js/main.js?v=6" defer></script>
 </body>
 </html>

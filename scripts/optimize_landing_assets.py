@@ -14,8 +14,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SCREENS = ROOT / "assets" / "screens"
 PROMO = ROOT / "assets" / "promo_60s_fa.mp4"
 PROMO_POSTER = SCREENS / "promo-video-poster.jpg"
-SCREEN_MAX_W = 440
-WEBP_QUALITY = 82
+SCREEN_MAX_W = 360
+WEBP_QUALITY = 74
+POSTER_MAX_W = 360
 
 
 def pngs() -> list[Path]:
@@ -46,6 +47,7 @@ def extract_promo_poster(ff: str, *, at_sec: float = 2.0) -> None:
         print("skip poster: missing", PROMO, file=sys.stderr)
         return
     SCREENS.mkdir(parents=True, exist_ok=True)
+    jpg_tmp = SCREENS / "_poster_frame.jpg"
     cmd = [
         ff,
         "-y",
@@ -54,21 +56,28 @@ def extract_promo_poster(ff: str, *, at_sec: float = 2.0) -> None:
         "-i",
         str(PROMO),
         "-vf",
-        "scale=720:1280:force_original_aspect_ratio=decrease",
+        f"scale={POSTER_MAX_W}:-2",
         "-vframes",
         "1",
         "-q:v",
-        "2",
+        "4",
         "-update",
         "1",
-        str(PROMO_POSTER),
+        str(jpg_tmp),
     ]
     subprocess.run(cmd, check=True)
-    kb = PROMO_POSTER.stat().st_size / 1024
-    print(f"poster: {PROMO_POSTER.name} {kb:.0f} KB")
+    poster_webp = SCREENS / "promo-video-poster.webp"
+    im = Image.open(jpg_tmp)
+    im.save(poster_webp, "WEBP", quality=78, method=6)
+    im.save(PROMO_POSTER, "JPEG", quality=82, optimize=True)
+    jpg_tmp.unlink(missing_ok=True)
+    print(
+        f"poster: {poster_webp.name} {poster_webp.stat().st_size / 1024:.0f} KB, "
+        f"{PROMO_POSTER.name} {PROMO_POSTER.stat().st_size / 1024:.0f} KB"
+    )
 
 
-def compress_promo(ff: str, *, height: int = 1280, crf: int = 28) -> None:
+def compress_promo(ff: str, *, height: int = 720, crf: int = 32) -> None:
     if not PROMO.is_file():
         print("skip promo: missing", PROMO, file=sys.stderr)
         return

@@ -3,6 +3,15 @@
   var reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var promo = document.querySelector('.promo-video');
   if (promo) {
+    var srcEl = promo.querySelector('source[data-src]');
+    if (srcEl) {
+      promo.addEventListener('play', function () {
+        if (!srcEl.getAttribute('src')) {
+          srcEl.src = srcEl.getAttribute('data-src');
+          promo.load();
+        }
+      }, { once: true });
+    }
     var touchStartY = 0;
     var touchScroll = false;
     promo.addEventListener('touchstart', function (e) {

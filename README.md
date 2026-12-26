@@ -3,7 +3,7 @@
 Static marketing site for the **پیش‌فاکتور** Android app (Cafe Bazaar). Plain HTML, CSS, and vanilla JavaScript—no build step, no npm, no CDN.
 
 **Live site (canonical):** https://pishfakctor.ir/  
-GitHub Pages fallback: https://mvcaction.github.io/pishfactor/
+**Hosting:** Cloudflare Pages (ریپو `mvcaction/pishfactor`). راه‌اندازی: `../docs-internal/CLOUDFLARE-PAGES-SETUP.md`
 
 SEO check: `node scripts/seo-check.mjs .`
 
@@ -17,7 +17,7 @@ From this folder:
 python -m http.server 8000
 ```
 
-Then open `http://localhost:8000/`. Any static file server works; do not open `index.html` as `file://` if you want video paths and relative assets to behave like production.
+Then open `http://localhost:8000/`. For production parity run `node scripts/build-dist.mjs` and serve `dist/`. Do not open `index.html` as `file://`.
 
 ## Replace placeholder assets
 
@@ -45,11 +45,13 @@ Then open `http://localhost:8000/`. Any static file server works; do not open `i
 | Real screenshots | pending | `assets/screens/` |
 | Optional Vazirmatn fonts | pending | `assets/fonts/` |
 
-## GitHub Pages
+## Deploy (Cloudflare Pages)
 
-Deployed from branch `main`, folder `/ (root)`. `.nojekyll` is included so Jekyll does not skip paths.
+- **Git (پیشنهادی):** اتصال ریپو در dashboard؛ هر `git push` روی `main`.
+- **دستی:** `npm exec wrangler@latest login` سپس `.\scripts\deploy-cloudflare-pages.ps1`
+- **راهنما:** `../docs-internal/CLOUDFLARE-PAGES-SETUP.md`
 
-**First-time setup (Persian):** see parent `../docs-internal/GITHUB-PAGES-SETUP.md` or run `gh auth login` then `.\scripts\deploy-github-pages.ps1`.
+`.nojekyll` برای سازگاری با GitHub Pages مانده؛ روی Cloudflare بی‌اثر است.
 
 Optional custom domain: add a `CNAME` file at the repo root with your hostname and configure DNS at your registrar.
 
